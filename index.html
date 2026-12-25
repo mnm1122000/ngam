@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>NGAM!</title>
+  <meta name="description" content="More than 30 small challenges for friends. Stop the clock, cut it in half, find the imposter. Closest wins.">
+  <meta name="theme-color" content="#ff6a1f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta property="og:title" content="NGAM! party challenges">
+  <meta property="og:description" content="Scan, join, and be the closest. 2 to 12 players, one phone each.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@500;600;700;800&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+  <main id="app"><div id="screen"></div></main>
+  <div id="fx" aria-hidden="true"></div>
+  <div id="modal"></div>
+  <div id="toast" role="status"></div>
+  <div id="net" class="hidden"></div>
+  <input id="filePick" type="file" accept="image/*" hidden>
+  <input id="camPick" type="file" accept="image/*" capture="user" hidden>
+  <input id="shotPick" type="file" accept="image/*" capture="environment" hidden>
+  <script src="vendor/mqtt.min.js"></script>
+  <script src="vendor/qrcode.js"></script>
+  <script type="module" src="js/app.js?v=1"></script>
+  <noscript>NGAM! needs JavaScript.</noscript>
+</body>
+</html>
